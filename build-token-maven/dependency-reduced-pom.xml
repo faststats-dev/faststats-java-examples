@@ -24,7 +24,7 @@
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>properties-maven-plugin</artifactId>
-        <version>1.2.1</version>
+        <version>1.5.0</version>
         <executions>
           <execution>
             <phase>initialize</phase>
@@ -88,7 +88,7 @@
     <dependency>
       <groupId>io.papermc.paper</groupId>
       <artifactId>paper-api</artifactId>
-      <version>26.3.build.248-stable</version>
+      <version>26.4.build.71-alpha</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>

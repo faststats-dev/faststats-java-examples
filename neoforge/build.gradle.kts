@@ -1,9 +1,9 @@
 plugins {
-    id("net.neoforged.moddev") version "2.0.148"
+    id("net.neoforged.moddev") version "2.0.150"
 }
 
 neoForge {
-    version = "26.3.0.77"
+    version = "26.4.0.34-beta"
 }
 
 configurations.configureEach {
@@ -11,6 +11,6 @@ configurations.configureEach {
 }
 
 dependencies {
-    implementation("dev.faststats.metrics:neoforge:0.33.0+mc26.3")
-    jarJar("dev.faststats.metrics:neoforge:0.33.0+mc26.3")
+    implementation("dev.faststats.metrics:neoforge:0.33.1+mc26.4")
+    jarJar("dev.faststats.metrics:neoforge:0.33.1+mc26.4")
 }

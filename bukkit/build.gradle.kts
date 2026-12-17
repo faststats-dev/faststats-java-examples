@@ -13,8 +13,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
-    implementation("dev.faststats.metrics:bukkit:0.33.0")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.+")
+    implementation("dev.faststats.metrics:bukkit:0.33.1")
 }
 
 tasks.shadowJar {

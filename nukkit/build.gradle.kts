@@ -15,7 +15,7 @@ repositories {
 
 dependencies {
     compileOnly("cn.nukkit:nukkit:1.0-SNAPSHOT")
-    implementation("dev.faststats.metrics:nukkit:0.33.0")
+    implementation("dev.faststats.metrics:nukkit:0.33.1")
 }
 
 tasks.shadowJar {

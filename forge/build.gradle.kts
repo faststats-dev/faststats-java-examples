@@ -3,7 +3,7 @@ import net.minecraftforge.gradle.MinecraftExtensionForProject
 import net.minecraftforge.jarjar.gradle.JarJarExtension
 
 plugins {
-    id("net.minecraftforge.gradle") version "7.0.40"
+    id("net.minecraftforge.gradle") version "7.0.42"
     id("net.minecraftforge.jarjar") version "0.2.3"
 }
 
@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly(minecraftExtension.dependency("net.minecraftforge:forge:26.3-66.1.9"))
-    implementation("dev.faststats.metrics:forge:0.33.0+mc26.3")
-    jarJar.configurationName("dev.faststats.metrics:forge:0.33.0+mc26.3")
+    compileOnly(minecraftExtension.dependency("net.minecraftforge:forge:26.4-67.0.6"))
+    implementation("dev.faststats.metrics:forge:0.33.1+mc26.4")
+    jarJar.configurationName("dev.faststats.metrics:forge:0.33.1+mc26.4")
 }
