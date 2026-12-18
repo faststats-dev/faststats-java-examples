@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.4.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.rc.+")
     implementation("dev.faststats.metrics:bukkit:0.33.1")
 }
 
