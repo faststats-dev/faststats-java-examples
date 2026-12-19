@@ -19,7 +19,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly(minecraftExtension.dependency("net.minecraftforge:forge:26.4-67.0.7"))
+    compileOnly(minecraftExtension.dependency("net.minecraftforge:forge:26.4-67.0.8"))
     implementation("dev.faststats.metrics:forge:0.33.1+mc26.4")
     jarJar.configurationName("dev.faststats.metrics:forge:0.33.1+mc26.4")
 }
