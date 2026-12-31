@@ -13,8 +13,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.velocitypowered:velocity-api:4.4.1")
-    annotationProcessor("com.velocitypowered:velocity-api:4.4.1")
+    compileOnly("com.velocitypowered:velocity-api:4.4.2")
+    annotationProcessor("com.velocitypowered:velocity-api:4.4.2")
     implementation("dev.faststats.metrics:velocity:0.33.1")
 }
 
